@@ -1,4 +1,4 @@
-# Olá! Eu sou Daniel Ribeiro 👋
+# Olá! Eu sou Daniel Ribeiro 
 
 💻 Desenvolvedor em formação  
 🎓 Cursando Análise e Desenvolvimento de Sistemas  
